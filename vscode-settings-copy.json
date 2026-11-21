@@ -8,7 +8,6 @@
   "[rust]": { "editor.defaultFormatter": "rust-lang.rust-analyzer" },
   "[python]": { "editor.defaultFormatter": "charliermarsh.ruff" },
 
-  // Terminal styling
   "terminal.integrated.fontFamily": "JetBrainsMono NFM",
   "terminal.integrated.fontSize": 13,
   "terminal.integrated.fontWeight": "normal"

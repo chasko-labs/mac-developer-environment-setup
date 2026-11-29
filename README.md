@@ -35,8 +35,8 @@ Font: JetBrains Mono Nerd Font for icons.
 
 ## Getting Started
 
-1. **Read the [setup log](2025-09-07-mac-mini-setup.md)** for step-by-step instructions, commands, and verification steps.
-
+1. **Read the [setup log](macOS-dev-setup.md)** for step-by-step instructions, commands, and verification steps.
+2. **Read the [terminal standard](docs/terminal-standard.md)** — Terminal.app + nine per-task profiles.
 3. **Run smoke tests** (see setup log) to confirm everything works.
 
 
@@ -48,7 +48,8 @@ We built this environment to be:
 
 ## More Info
 
-For full details, troubleshooting, and explanations, see [`2025-09-07-mac-mini-setup.md`](2025-09-07-mac-mini-setup.md).
+For full details, troubleshooting, and explanations, see [`macOS-dev-setup.md`](macOS-dev-setup.md).
+Terminal standard (nine per-task profiles, Ghostty removal): [`docs/terminal-standard.md`](docs/terminal-standard.md).
 
 ---
 
@@ -95,4 +96,4 @@ AWS S3 for storage (bucket: `ultron-embeddings-<account-id>`).
 
 - Integrate Terraform.
 
-_This README is your quick reference. For the full environment setup walkthrough, see the setup log in [2025-09-07-mac-mini-setup.md]
+_This README is your quick reference. For the full environment setup walkthrough, see the setup log in [macOS-dev-setup.md](macOS-dev-setup.md).

@@ -116,9 +116,8 @@ brew install --cask font-jetbrains-mono-nerd-font
 
 **Terminals + Editors:**
 
-```sh
-brew install --cask iterm2
-```
+Apple Terminal.app is the standard — no cask, no iTerm2, no Ghostty.
+Per-task profiles live in `terminal-profiles/` (see `docs/terminal-standard.md`).
 
 ### 1.4 Verification
 
@@ -497,8 +496,8 @@ hello py
 
 ## Step 7 — Additional Styling & Organization
 
-- Starship configuration (`starship.toml`)
-- iTerm2 transparency
+- Starship default prompt (no `starship.toml`; powerline variants archived, need approval)
+- Terminal.app per-task profiles (`terminal-profiles/`, see `docs/terminal-standard.md`)
 - zsh-autosuggestions
 - zsh-syntax-highlighting
 - Default working directory is now `~/Code` (set in `.zshrc`)

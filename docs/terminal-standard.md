@@ -27,6 +27,21 @@ title shows the task name. Profiles were built 2026-11-29 via AppleScript
 (`make new settings set` + per-profile colors) and exported with
 `defaults export`; see `.terminal` files in `terminal-profiles/`.
 
+## Background images
+
+Each profile (including `Basic` and `catppuccin-mocha`) has a generated
+background in `terminal-profiles/backgrounds/` (1920x1200 JPEG). Images were
+made with the Muse image API, then treated with Pillow: fit + slight blur,
+68% blend toward the profile's solid background color, radial vignette to
+near-black edges. Mean luminance 17-28/255, so light text stays readable.
+`BackgroundImagePath` in each `.terminal` file points at its image by
+absolute path.
+
+Quirk: importing a `.terminal` file names the profile from the *filename*,
+ignoring the internal name key (and colliding imports gain a ` 1` suffix —
+delete the original first). Live profile names were re-titled with spaces
+after import; filenames stay dashed for shell sanity.
+
 ## Import
 
 Double-click a `.terminal` file, or run from this repo root:

@@ -1278,7 +1278,16 @@
 	xg3LDdMAAAAAAAACAQAAAAAAAAAqAAAAAAAAAAAAAAAAAAAN1g==
 	</data>
 	<key>BackgroundImagePath</key>
-	<string>/Users/bryanchasko/code/chasko-labs/mac-developer-environment-setup/terminal-profiles/backgrounds/Mocha.jpg</string>
+	<data>
+	YnBsaXN0MDDUAQIDBAUGFhlZJGFyY2hpdmVyWCRvYmplY3RzVCR0b3BYJHZlcnNpb25f
+	EA9OU0tleWVkQXJjaGl2ZXKkBwgJEFUkbnVsbF8QcmZpbGU6Ly8vVXNlcnMvYnJ5YW5j
+	aGFza28vY29kZS9jaGFza28tbGFicy9tYWMtZGV2ZWxvcGVyLWVudmlyb25tZW50LXNl
+	dHVwL3Rlcm1pbmFsLXByb2ZpbGVzL2JhY2tncm91bmRzL01vY2hhLmpwZ9MKCwwNDg9W
+	JGNsYXNzV05TLmJhc2VbTlMucmVsYXRpdmWAA4AAgAHSERITFFgkY2xhc3Nlc1okY2xh
+	c3NuYW1lohQVVU5TVVJMWE5TT2JqZWN00RcYVHJvb3SAAhIAAYagAAgAEQAbACQAKQAy
+	AEQASQBPAMQAywDSANoA5gDoAOoA7ADxAPoBBQEIAQ4BFwEaAR8BIQAAAAAAAAIBAAAA
+	AAAAABoAAAAAAAAAAAAAAAAAAAEm
+	</data>
 	<key>Bell</key>
 	<false/>
 	<key>CursorBlink</key>

@@ -1,20 +1,20 @@
 # Mac Developer Environment Setup — Overview & Quick Start
 
-This organizes the tooling Bryan deployed when setting up a cloud-first developer environment on macOS (Apple Silicon, tested on Sequoia 15.6.1), capable of handling light rust, python, and javascript workloads locally as part of ongoing GenAI project work as well as contracting customer/community needs. 
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+This organizes the tooling Bryan deployed when setting up a cloud-first developer environment on macOS (Apple Silicon, tested on Sequoia 15.6.1), capable of handling light rust, python, and javascript workloads locally as part of ongoing GenAI project work as well as contracting customer/community needs.
 
 ## Bias
 
-Preference for zsh shell [historically have enjoyed oh-my-zsh], vim, VSCode, transparent or light gradient graphic backgrounds, highly accessible fonts/colors, readiness to work in current versions of Python, Rust, and Typescript with autocompliance to best practices on file saves, tons of linting, and lots of autocompletion available.  Documentation orgranized into md files soas to be lightweight and friendly to crawlers and scrapers for LLM ease of use. Desire to keep root user directory (containing downloads, documents, etc) separate from code environment stuff, will lead to containerization and deployment of AWS CodeCatalyst [https://codecatalyst.aws/explore/dev-environments], and evaluate containerization. For now, need to connect to and deploy REST API tooling, secure aws account cli / cdk access to depoy - JSONL for embeddings and interchange. 
+Preference for zsh shell [historically have enjoyed oh-my-zsh], vim, VSCode, transparent or light gradient graphic backgrounds, highly accessible fonts/colors, readiness to work in current versions of Python, Rust, and Typescript with autocompliance to best practices on file saves, tons of linting, and lots of autocompletion available. Documentation orgranized into md files soas to be lightweight and friendly to crawlers and scrapers for LLM ease of use. Desire to keep root user directory (containing downloads, documents, etc) separate from code environment stuff, will lead to containerization and deployment of AWS CodeCatalyst [https://codecatalyst.aws/explore/dev-environments], and evaluate containerization. For now, need to connect to and deploy REST API tooling, secure aws account cli / cdk access to depoy - JSONL for embeddings and interchange.
 
 ## Contributing Principles
 
-- Aim for clean, working code consistent with a Rust-preferred, 
+- Aim for clean, working code consistent with a Rust-preferred,
   JSONL-centered architecture, abstraction towards quick task completion prioritizes Serverless / Vercel architectures.
 - Prefer improvement and consolidation over duplication.
 - Reject fragile hacks, unchecked errors, or untested code.
 - Maintain predictable structure and clear tests.
-
-
 
 ## To-dos for this tooling
 
@@ -29,7 +29,7 @@ Preference for zsh shell [historically have enjoyed oh-my-zsh], vim, VSCode, tra
 
 **Editor:**
 
-VS Code with Copilot, Rust Analyzer, Ruff, Prettier, ESLint, and GitLens. 
+VS Code with Copilot, Rust Analyzer, Ruff, Prettier, ESLint, and GitLens.
 
 Font: JetBrains Mono Nerd Font for icons.
 
@@ -38,7 +38,6 @@ Font: JetBrains Mono Nerd Font for icons.
 1. **Read the [setup log](macOS-dev-setup.md)** for step-by-step instructions, commands, and verification steps.
 2. **Read the [terminal standard](docs/terminal-standard.md)** — Terminal.app + nine per-task profiles.
 3. **Run smoke tests** (see setup log) to confirm everything works.
-
 
 We built this environment to be:
 
@@ -60,8 +59,8 @@ Terminal standard (nine per-task profiles, Ghostty removal): [`docs/terminal-sta
 - spend more time customizing backgrounds, icons, etc
 
 - Test REST API tooling use case:
-https://developer.marvel.com/
-(sign in with your Disney Plus account 🐭)
+  https://developer.marvel.com/
+  (sign in with your Disney Plus account 🐭)
 
 ### AWS CLI & SSM Plugin (Next Step)
 
@@ -89,10 +88,10 @@ Switch between accounts using the `--profile` flag as needed. Make sure both are
 All other setup steps are complete and verified. Once AWS CLI is installed and both accounts are configured, your Mac developer environment will be fully provisioned.
 
 - Test AWS use case:
-AWS S3 for storage (bucket: `ultron-embeddings-<account-id>`).
+  AWS S3 for storage (bucket: `ultron-embeddings-<account-id>`).
 
 - Create data ingestion pipeline to assemble ultron embeddings.
-[https://github.com/BryanChasko/ultron-embeddings]
+  [https://github.com/BryanChasko/ultron-embeddings]
 
 - Integrate Terraform.
 
